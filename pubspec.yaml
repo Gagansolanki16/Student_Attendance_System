@@ -1,0 +1,42 @@
+name: flutter_project
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  firebase_core: ^2.32.0 
+  firebase_auth: ^4.20.0
+  cloud_firestore: ^4.17.4
+  provider: ^6.1.2
+  image_picker: ^1.0.7  # For picking images from gallery/camera
+  firebase_storage: ^11.7.7
+
+  cupertino_icons: ^1.0.8
+
+  # Add webview packages explicitly
+  webview_flutter: ^4.13.0
+  webview_flutter_android: ^4.10.2
+  webview_flutter_wkwebview: ^3.23.0
+  webview_flutter_platform_interface: ^2.14.0
+
+  # Add xml explicitly
+  xml: ^6.6.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/

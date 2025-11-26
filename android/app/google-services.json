@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1046392015673",
+    "project_id": "student-attendance-syste-18642",
+    "storage_bucket": "student-attendance-syste-18642.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046392015673:android:8e0176abfd1988da33b6e8",
+        "android_client_info": {
+          "package_name": "com.example.flutter_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcg5H1Y-FR6eoQfhCTejqqjKT0m8Z2Gtk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1046392015673:android:49d2b0b89fcbe2eb33b6e8",
+        "android_client_info": {
+          "package_name": "com.example.student_attendance_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcg5H1Y-FR6eoQfhCTejqqjKT0m8Z2Gtk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
